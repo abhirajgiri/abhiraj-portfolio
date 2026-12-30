@@ -1,0 +1,87 @@
+
+
+:root {
+  color-scheme: dark;
+  font-family: 'DM Sans', sans-serif;
+
+  --bg: #080808;
+  --text: #f5f5f5;
+  --muted: #858585;
+  --line: #292929;
+  --accent: #38bdf8;
+
+  background: var(--bg);
+  color: var(--text);
+}
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #171717;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-width: 320px;
+  background: #ffffff;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+button,
+a {
+  font: inherit;
+}
+/* BLUE INK CLICK SPLASH */
+
+.ink-splash {
+  position: fixed;
+  width: 14px;
+  height: 14px;
+
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;
+
+  background: radial-gradient(
+    circle,
+    rgba(56, 189, 248, 0.65) 0%,
+    rgba(56, 189, 248, 0.35) 45%,
+    rgba(56, 189, 248, 0) 75%
+  );
+
+  transform: translate(-50%, -50%) scale(0.3);
+
+  animation: inkSplash 650ms ease-out forwards;
+}
+
+@keyframes inkSplash {
+  0% {
+    transform: translate(-50%, -50%) scale(0.3);
+    opacity: 0.9;
+  }
+
+  45% {
+    transform: translate(-50%, -50%) scale(3.5);
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: translate(-50%, -50%) scale(5);
+    opacity: 0;
+  }
+}
+/* BLUE CURSOR INK TRAIL */
+
+.cursor-trail {
+  position: fixed;
+  inset: 0;
+  z-index: 99998;
+  pointer-events: none;
+}
